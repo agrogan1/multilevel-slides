@@ -1,0 +1,63 @@
+---
+title: "Multilevel Slides"
+subtitle: "Slides and Other Materials from Multilevel Workshop"
+author: 
+  - name: "Andy Grogan-Kaylor"
+    url: https://agrogan1.github.io/
+date: "today"
+format: html
+---
+
+```{r}
+#| echo: false
+#| output: false
+
+library(bslib)
+
+library(shiny)
+
+library(htmltools)
+
+```
+
+```{css, echo=FALSE, eval=FALSE}
+
+.card-body {
+  font-size: 11px !important; 
+  }
+
+```
+
+```{r}
+#| echo: false
+#| eval: true
+
+# theme = bs_theme(font_scale = 0.5)
+
+layout_column_wrap(
+  width = 1/3,
+  # height = 700,
+  card(card_header(class = "bg-dark", 
+                   "Estimation of p Values"), 
+       card_body(card_image(src = "clustering.png"),
+                 markdown("[clustering.html](clustering.html)"))), 
+
+  card(card_header(class = "bg-dark", 
+                   "Multilevel Structure"), 
+       card_body(card_image(src = "multilevel-structure.png"),
+                 markdown("[multilevel-structure.html](multilevel-structure.html)"))), 
+  
+  card(card_header(class = "bg-dark", 
+                   "Simulated Multilevel Data"), 
+       card_body(card_image(src = "caregiving.png"), 
+                 markdown("[simulated-multilevel-data.html](simulated-multilevel-data.html)"))), 
+  
+  card(card_header(class = "bg-dark", 
+                   "Multilevel Workshop"), 
+       card_body(card_image(src = "multilevel-workshop.png"), 
+                 markdown("[multilevel-workshop.html](https://agrogan1.github.io/multilevel-workshop/multilevel-workshop.html)")))
+)
+
+```
+
+
