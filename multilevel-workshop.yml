@@ -1,0 +1,23 @@
+title: "Multilevel Workshop"
+author: "Andy Grogan-Kaylor"
+date: "today"
+smaller: true
+scrollable: true
+slide-level: 3
+echo: true
+lightbox: true
+bibliography: multilevel-workshop.bib
+csl: apa.csl
+css: multilevel-workshop-slides.css
+title-slide-attributes:
+  data-background-image: earth.png
+  data-background-color: "black"
+  data-background-size: contain
+  data-background-opacity: "1.0"
+controls: true
+controls-tutorial: true
+slide-number: true
+progress: true
+transition: slide
+transition-speed: slow
+chalkboard: true
