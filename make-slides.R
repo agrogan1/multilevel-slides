@@ -1,20 +1,23 @@
-# setup
-
-setwd("~/Desktop/demo")
+# make slides for multilevel-slides
+# from materials in multilevel-workshop
 
 library(quarto)
 
 # clustering
 
-file.copy(from = "~/Desktop/GitHub/multilevel-workshop/clustering.qmd",
+file.copy(from = "../multilevel-workshop/clustering.qmd",
           to = "clustering.qmd",
           overwrite = TRUE)
+
+write("# References", 
+      file = "clustering.qmd", 
+      append = TRUE)
 
 quarto::quarto_render(
   input = "clustering.qmd",
   output_format = "revealjs",
-  metadata = yaml::yaml.load_file("clustering.yml")
-)
+  metadata = yaml::yaml.load_file("clustering.yml"))
+
 
 # multilevel structure
 
