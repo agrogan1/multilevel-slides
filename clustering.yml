@@ -4,7 +4,7 @@ date: "today"
 smaller: true
 scrollable: true
 lightbox: true
-bibliography: multilevel-workshop.bib
+bibliography: multilevel-slides.bib
 csl: apa.csl
 css: multilevel-workshop-slides.css
 title-slide-attributes:
