@@ -18,45 +18,49 @@ quarto::quarto_render(
   output_format = "revealjs",
   metadata = yaml::yaml.load_file("clustering.yml"))
 
-
 # multilevel structure
 
-file.copy(from = "~/Desktop/GitHub/multilevel-workshop/multilevel-structure.qmd",
+file.copy(from = "../multilevel-workshop/multilevel-structure.qmd",
           to = "multilevel-structure.qmd",
           overwrite = TRUE)
+
+write("# References", 
+      file = "multilevel-structure.qmd", 
+      append = TRUE)
 
 quarto::quarto_render(
   input = "multilevel-structure.qmd",
   output_format = "revealjs",
-  metadata = yaml::yaml.load_file("multilevel-structure.yml")
-)
+  metadata = yaml::yaml.load_file("multilevel-structure.yml"))
 
 # simulated multilevel data
 
-file.copy(from = "~/Desktop/GitHub/multilevel-workshop/simulated_multilevel_data.dta",
+file.copy(from = "../multilevel-workshop/simulated_multilevel_data.dta",
           to = "simulated_multilevel_data.dta",
           overwrite = TRUE)
 
-file.copy(from = "~/Desktop/GitHub/multilevel-workshop/simulated-multilevel-data.qmd",
+file.copy(from = "../multilevel-workshop/simulated-multilevel-data.qmd",
           to = "simulated-multilevel-data.qmd",
           overwrite = TRUE)
+
+write("# References", 
+      file = "simulated-multilevel-data.qmd", 
+      append = TRUE)
 
 quarto::quarto_render(
   input = "simulated-multilevel-data.qmd",
   output_format = "revealjs",
-  metadata = yaml::yaml.load_file("simulated-multilevel-data.yml")
-)
+  metadata = yaml::yaml.load_file("simulated-multilevel-data.yml"))
 
 # multilevel workshop
 
-# file.copy(from = "~/Desktop/GitHub/multilevel-workshop/multilevel-workshop.qmd",
+# file.copy(from = "../multilevel-workshop/multilevel-workshop.qmd",
 #           to = "multilevel-workshop.qmd",
 #           overwrite = TRUE)
-
+# 
 # quarto::quarto_render(
 #   input = "multilevel-workshop.qmd",
 #   output_format = "revealjs",
-#   metadata = yaml::yaml.load_file("multilevel-workshop.yml")
-# )
+#   metadata = yaml::yaml.load_file("multilevel-workshop.yml"))
 
 

@@ -6,7 +6,7 @@ scrollable: true
 lightbox: true
 bibliography: multilevel-slides.bib
 csl: apa.csl
-css: multilevel-workshop-slides.css
+css: multilevel-slides.css
 title-slide-attributes:
   data-background-image: earth.png
   data-background-color: "black"
