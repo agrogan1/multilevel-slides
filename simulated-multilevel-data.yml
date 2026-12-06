@@ -9,10 +9,10 @@ bibliography: multilevel-slides.bib
 csl: apa.csl
 css: multilevel-slides.css
 title-slide-attributes:
-  data-background-image: earth.png
+  data-background-image: caregiving.png
   data-background-color: "black"
   data-background-size: contain
-  data-background-opacity: "1.0"
+  data-background-opacity: "0.5"
 controls: true
 controls-tutorial: true
 slide-number: true
