@@ -1,6 +1,6 @@
 ---
 title: "Multilevel Slides"
-subtitle: "Slides and Other Materials from Multilevel Workshop"
+subtitle: "Slides and Other Materials from [Multilevel Workshop](https://agrogan1.github.io/multilevel-workshop/)"
 author: 
   - name: "Andy Grogan-Kaylor"
     url: https://agrogan1.github.io/
@@ -53,7 +53,7 @@ layout_column_wrap(
                  markdown("[simulated-multilevel-data.html](simulated-multilevel-data.html)"))), 
   
   card(card_header(class = "bg-dark", 
-                   "Multilevel Workshop"), 
+                   "A Chapter From Multilevel Workshop"), 
        card_body(card_image(src = "multilevel-workshop.png"), 
                  markdown("[multilevel-workshop.html](https://agrogan1.github.io/multilevel-workshop/multilevel-workshop.html)")))
 )
