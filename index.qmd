@@ -55,7 +55,11 @@ layout_column_wrap(
   card(card_header(class = "bg-dark", 
                    "A Chapter From Multilevel Workshop"), 
        card_body(card_image(src = "multilevel-workshop.png"), 
-                 markdown("[multilevel-workshop.html](https://agrogan1.github.io/multilevel-workshop/multilevel-workshop.html)")))
+                 markdown("[multilevel-workshop.html](https://agrogan1.github.io/multilevel-workshop/multilevel-workshop.html)"))),
+    card(card_header(class = "bg-dark", 
+                   "For Future Study, See..."), 
+       card_body(card_image(src = "multilevel-thinking.png"), 
+                 markdown("[Multilevel Thinking](https://agrogan1.github.io/posts/multilevel-thinking/)")))
 )
 
 ```
