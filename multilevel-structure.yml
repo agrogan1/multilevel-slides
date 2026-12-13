@@ -8,7 +8,7 @@ bibliography: multilevel-slides.bib
 csl: apa.csl
 css: multilevel-slides.css
 title-slide-attributes:
-  data-background-image: earth.png
+  data-background-image: clustering2.png
   data-background-color: "black"
   data-background-size: contain
   data-background-opacity: "1.0"
