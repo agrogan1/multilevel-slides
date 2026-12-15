@@ -1,11 +1,14 @@
 ---
 title: "Multilevel Slides"
-subtitle: "Slides and Other Materials from [Multilevel Workshop](https://agrogan1.github.io/multilevel-workshop/)"
+subtitle: "Slides and Other Materials Based Upon [Multilevel Workshop](https://agrogan1.github.io/multilevel-workshop/)"
 author: 
   - name: "Andy Grogan-Kaylor"
     url: https://agrogan1.github.io/
 date: "today"
-format: html
+format: 
+  html:
+    toc: true
+    number-sections: true
 ---
 
 ```{r}
@@ -28,6 +31,8 @@ library(htmltools)
 
 ```
 
+# Why Are Multilevel Models Important?
+
 ```{r}
 #| echo: false
 #| eval: true
@@ -45,19 +50,55 @@ layout_column_wrap(
   card(card_header(class = "bg-dark", 
                    "Multilevel Structure"), 
        card_body(card_image(src = "multilevel-structure.png"),
-                 markdown("[multilevel-structure.html](multilevel-structure.html)"))), 
+                 markdown("[multilevel-structure.html](multilevel-structure.html)")))
+)
+
+```
+
+# What Is Some Sample Data That We Can Use?
+
+```{r}
+#| echo: false
+#| eval: true
+
+layout_column_wrap(
+  width = 1/3,
   
   card(card_header(class = "bg-dark", 
                    "Simulated Multilevel Data"), 
        card_body(card_image(src = "caregiving.png"), 
-                 markdown("[simulated-multilevel-data.html](simulated-multilevel-data.html)"))), 
-  
+                 markdown("[simulated-multilevel-data.html](simulated-multilevel-data.html)")))
+)
+
+```
+
+# What Are The Basics Of Multilevel Modeling?
+
+```{r}
+#| echo: false
+#| eval: true
+
+layout_column_wrap(
+  width = 1/3,
   card(card_header(class = "bg-dark", 
                    "A Chapter From Multilevel Workshop"), 
        card_body(card_image(src = "multilevel-workshop.png"), 
-                 markdown("[multilevel-workshop.html](https://agrogan1.github.io/multilevel-workshop/multilevel-workshop.html)"))),
-    card(card_header(class = "bg-dark", 
-                   "For Future Study, See..."), 
+                 markdown("[multilevel-workshop.html](https://agrogan1.github.io/multilevel-workshop/multilevel-workshop.html)")))
+)
+  
+```
+
+# For Further Study
+
+```{r}
+#| echo: false
+#| eval: true
+
+layout_column_wrap(
+  width = 1/3,
+  
+  card(card_header(class = "bg-dark", 
+                   "For Further Study, See..."), 
        card_body(card_image(src = "multilevel-thinking.png"), 
                  markdown("[Multilevel Thinking](https://agrogan1.github.io/posts/multilevel-thinking/)")))
 )
