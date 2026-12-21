@@ -1,6 +1,6 @@
 ---
 title: "Multilevel Slides"
-subtitle: "Slides and Other Materials Based Upon [Multilevel Workshop](https://agrogan1.github.io/multilevel-workshop/)"
+subtitle: A Simplified Introduction to Multilevel Models <br>Based Upon [Multilevel Workshop](https://agrogan1.github.io/multilevel-workshop/)
 author: 
   - name: "Andy Grogan-Kaylor"
     url: https://agrogan1.github.io/
@@ -81,7 +81,8 @@ layout_column_wrap(
 layout_column_wrap(
   width = 1/3,
   card(card_header(class = "bg-dark", 
-                   "A Chapter From Multilevel Workshop"), 
+                   style = "font-size: 80%;",
+                   "Simplified Discussion Drawing From A Chapter From Multilevel Workshop"), 
        card_body(card_image(src = "multilevel-workshop.png"), 
                  markdown("[multilevel-workshop.html](https://agrogan1.github.io/multilevel-workshop/multilevel-workshop.html)")))
 )
